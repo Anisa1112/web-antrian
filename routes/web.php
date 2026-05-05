@@ -14,6 +14,7 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', function () {
+<<<<<<< HEAD
     return view('user.dashboard');
 });
 Route::get('/daftar', function () {
@@ -50,3 +51,7 @@ Route::get('/total', function () {
     return view('Admin.total');
 });
 
+=======
+    return view('welcome');
+});
+>>>>>>> aceb0edc7856ca47a242f9c3dff1c22535998a29
