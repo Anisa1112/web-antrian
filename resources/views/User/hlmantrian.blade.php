@@ -22,7 +22,7 @@
         </div>
         <div class="col-md-6 box-kedua d-flex justify-content-center align-items-center ms-5">
             {{-- <img src="Image/image-tunggu.png" class="image-tunggu "> --}}
-            <video id="myVideo" width="500" height="420" muted>
+            <video id="myVideo" class="video-antrian" muted>
                 <source src="{{ asset('video/video-contoh.mp4') }}" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
@@ -60,7 +60,7 @@
                 B004
             </div>
         </div>
-        <div class="col-md-4  box-loket1-now d-flex justify-content-evenly ms-5 flex-column">
+        <div class="col-md-4  box-loket3-now d-flex justify-content-evenly ms-5 flex-column">
             <div class="row loket1-text d-flex justify-content-center align-items-center">
                 Loket 3
             </div>

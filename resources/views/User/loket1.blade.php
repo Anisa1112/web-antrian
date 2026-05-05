@@ -3,8 +3,8 @@
     @include('partials.navbar3')
 
     <div class="row ">
-        <div class="col-md-12 d-flex justify-content-center align-items-center w-100 flex-column mt-5">
-            <div class="row d-flex justify-content-center nama-loket1 mt-4 ">
+        <div class="col-md-12 d-flex justify-content-center align-items-center w-100 flex-column ">
+            <div class="row d-flex justify-content-center nama-loket1  ">
                 Poliklinik Umum
             </div>
             <div class="row tanggal d-flex justify-content-center mb-5">
@@ -50,7 +50,7 @@
         </div>
         <div class="col-md-4 d-flex-justify-content-center">
             <a class="d-flex justify-content-center" href="/data"><button type="button"
-                    class="btn btn-secondary button ">Daftar</button></a>
+                    class="btn btn-secondary button-daftar ">Daftar</button></a>
         </div>
         <div class="col-md-4 d-flex align-items-center justify-content-start mt-2">
             <img src="Image/line-kirim.png" class="line-kirim2">

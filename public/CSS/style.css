@@ -3,11 +3,12 @@
 body{
     font-family: 'Inter', sans-serif;
     margin: 0;
+    
     padding: 0;
     position: relative;
     overflow: hidden;
     z-index: 9999;
-    background-color: #F0F9F6;
+    background-color: #1ae7a2;
     height: 100vh;
   
 }
@@ -88,6 +89,15 @@ a {
     padding: 6px 16px;
     border-color: #A4C3B2;  
 
+}
+.button-daftar{
+    border-radius: 4px;
+    background: #A4C3B2;
+    box-shadow: 0px 7px 21px 0px rgba(37, 44, 97, 0.20), 0px 3px 8px 0px rgba(136, 144, 194, 0.25);
+    font-weight: 500;
+    color: #FFF;
+    padding: 6px 16px;
+    border-color: #A4C3B2;  
 }
 
 .box{
@@ -327,6 +337,13 @@ width: 340px;
 height: 200px;
 flex-shrink: 0;
 }
+.box-loket3-now{
+    border-radius: 8px;
+    background: #779A8A;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    width: 330px;
+    height: 210px;
+}
 .loket1-text{
     color: #EAF4F4;
 font-size: 24px;
@@ -339,7 +356,7 @@ font-weight: 500;
 }
 
 .loket-main{
-    height: 100vh;
+    height: 63vh;
     overflow: hidden;
 }
 .bg-loket2{
@@ -373,9 +390,30 @@ font-weight: 500;
     top: 394px;
     left: 264px;
 }
+.video-antrian{
+    width: 500px;
+    height: 420px;
 
-
-
+}
+.bg1-hlmantrian{
+    z-index: -1;
+    position: absolute;
+    bottom: 0;
+    right: 350px;
+  
+}
+.bg2-hlmantrian{
+    z-index: -1;
+    position: absolute;
+    top: 250px;
+    left: 0;
+}
+.bg3-hlmantrian{
+    z-index: -1;
+    position: absolute;
+    left: 0;
+    top:0;
+}
 
 
 
@@ -584,6 +622,7 @@ background: #A4C3B2;
     height: 307px;
     border-radius: 5px;
     background: #455A64;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
 }
 .text-panew{
     color: #F6FFF8;
@@ -595,6 +634,7 @@ background: #A4C3B2;
     height: 166px;
     border-radius: 5px;
     background: #455A64;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
 }
 .sound-icon{
     width: 51px;

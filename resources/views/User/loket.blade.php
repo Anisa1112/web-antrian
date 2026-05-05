@@ -3,20 +3,20 @@
 @section('container')
     @include('partials.navbar2')
     <style>
-        .dropdown-center:hover .dropdown-menu {
-            display: block;
+        .box-loket {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
         }
 
-        .dropdown-menu {
-            display: none;
-            position: absolute;
-            z-index: 1000;
+        .box-loket.show {
+            opacity: 1;
+            transform: translateY(0);
         }
     </style>
 
     <div class="col-md-12 loket-main d-flex justify-content-center align-items-center flex-column">
-
-        <div class="row tujuan d-flex justify-content-center align-items-center mb-4">
+        <div class="row tujuan d-flex justify-content-center align-items-center mb-5 ">
             Pilih Tujuan Anda
         </div>
         <div class="row loket d-flex justify-content-center gap-5">
@@ -38,18 +38,17 @@
                             Poliklinik Umum
                         </button>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#"> Melayani: <br>1. Pelayanan kesehatan umum <br>2.
-                                    Konseling kesehatan <br>3. Rujukan <br>4. Surat Sehat <br>5. Surat sakit/dokter</a></li>
-
+                            <li><a class="dropdown-item" href="#"> Melayani: <br>1. Pelayanan kesehatan umum <br>2. Konseling kesehatan <br>3. Rujukan <br>4. Surat Sehat <br>5. Surat sakit/dokter</a></li>
                         </ul>
                     </div>
                 </div>
-
             </div>
             <div class="col-md-4 box-loket d-flex justify-content-center align-items-center flex-column">
-                <div class="row mb-3">
-                    <img src="Image/image-loket2.png" class="image-loket1">
-                </div>
+                <a href="/loket2">
+                    <div class="row mb-3">
+                        <img src="Image/image-loket2.png" class="image-loket1">
+                    </div>
+                </a>
                 <div class="row mb-3">
                     <img src="Image/line-loket.png" class="line-loket">
                 </div>
@@ -62,17 +61,17 @@
                             Poliklinik Gigi & Mulut
                         </button>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#"> Melayani: <br>1. Pengobatan gigi dan mulut <br>2.
-                                    Konsultasi gigi dan mulut <br>3. Pencabutan gigi</a></li>
-
+                            <li><a class="dropdown-item" href="#"> Melayani: <br>1. Pengobatan gigi dan mulut <br>2. Konsultasi gigi dan mulut <br>3. Pencabutan gigi</a></li>
                         </ul>
                     </div>
                 </div>
             </div>
             <div class="col-md-4 box-loket d-flex justify-content-center align-items-center flex-column">
-                <div class="row mb-3">
-                    <img src="Image/image-loket3.png" class="image-loket1">
-                </div>
+                <a href="/loket3">
+                    <div class="row mb-3">
+                        <img src="Image/image-loket3.png" class="image-loket1">
+                    </div>
+                </a>
                 <div class="row mb-3">
                     <img src="Image/line-loket.png" class="line-loket">
                 </div>
@@ -85,28 +84,25 @@
                             Poliklinik Ibu & Anak
                         </button>
                         <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#"> Melayani: <br>1. Pemeriksaan kehamilan <br>2. Nifas
-                                    <br>3. kasus</a></li>
-
+                            <li><a class="dropdown-item" href="#"> Melayani: <br>1. Pemeriksaan kehamilan <br>2. Nifas <br>3. kasus</a></li>
                         </ul>
                     </div>
                 </div>
             </div>
         </div>
     </div>
+
     <script>
         document.addEventListener("DOMContentLoaded", function() {
-            var dropdowns = document.querySelectorAll('.dropdown-center');
+            var boxLoket = document.querySelectorAll('.box-loket');
 
-            dropdowns.forEach(function(dropdown) {
-                dropdown.addEventListener('mouseover', function() {
-                    this.querySelector('.dropdown-menu').classList.add('show');
+            function showBoxLoket() {
+                boxLoket.forEach(function(box) {
+                    box.classList.add('show');
                 });
+            }
 
-                dropdown.addEventListener('mouseout', function() {
-                    this.querySelector('.dropdown-menu').classList.remove('show');
-                });
-            });
+            setTimeout(showBoxLoket, 300);
         });
     </script>
 @endsection

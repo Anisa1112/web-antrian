@@ -1,4 +1,7 @@
-<img src="Image/background-antri.png" class="background-page5">
+{{-- <img src="Image/background-antri.png" class="background-page5"> --}}
+<img src="Image/bg1-hlmantrian.png" class="bg1-hlmantrian">
+<img src="Image/bg2-hlmantrian.png" class="bg2-hlmantrian">
+<img src="Image/bg3-hlmantrian.png" class="bg3-hlmantrian">
 <nav>
     <ul class="nav p-3 justify-content-between">
         <li class="logo-image">

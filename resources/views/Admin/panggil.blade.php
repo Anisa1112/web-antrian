@@ -12,7 +12,7 @@
                     <div class="row text-panew d-flex justify-content-center align-items-center mb-4">
                         Loket 1
                     </div>
-                    <div class="row d-flex justify-content-center align-items-center">
+                    <div class="row d-flex ms-1 align-items-center">
                         <img src="Image/image-loket1.png" class="image-loket1-panggil">
                     </div>
                 </div>
